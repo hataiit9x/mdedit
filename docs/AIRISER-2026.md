@@ -1,5 +1,7 @@
 # Checklist tham gia AI Riser Vietnam 2026 — #BuildwithGoogleAI
 
+> **Cập nhật 2026-12-08:** Đã đối chiếu checklist với repo. Các mục có bằng chứng trong `README.md` (link app `mdedit.ai.studio`, link dự án AI Studio, video YouTube, bài LinkedIn) và bản release v1.0.0 (commit `8700c50`, `package.json` version `1.0.0`) đã được đánh dấu. Còn lại: xác nhận tài khoản AI Studio đủ điều kiện Starter Tier (Bước 0), các bước build/test trong AI Studio (Bước A), đồng bộ GitHub từ AI Studio, thông số quay và mô tả public của video (Bước C), và **toàn bộ Bước E — nộp form AI Riser** (chưa có bằng chứng đã nộp).
+
 ## Thông tin chương trình
 
 | Hạng mục | Điểm |
@@ -15,8 +17,8 @@
 
 ## Bắt buộc chuẩn bị trước khi nộp form
 
-- [ ] **AI Studio link**: app được build bằng Google AI Studio (Share → Public → Copy link)
-- [ ] **Video demo**: YouTube public
+- [x] **AI Studio link**: app được build bằng Google AI Studio (Share → Public → Copy link) — đã có link trong [`README.md`](../README.md)
+- [x] **Video demo**: YouTube public — đã có link YouTube trong [`README.md`](../README.md)
 - [x] **Bài social post**: [LinkedIn — Tai Ha](https://www.linkedin.com/posts/hatai-it9x_buildwithgoogleai-airiservietnam2026-mdedit-share-7497910968891396096-bnmF/) (public, đầy đủ video + hành trình + câu chuyện cá nhân)
 
 ## Lộ trình thực hiện
@@ -33,10 +35,10 @@
 - [ ] Test kỹ: autosave, mở/lưu file, 8 hành động AI, export
 
 ### Bước B — Lấy 2 link
-- [ ] **AI Studio link**: Share → access Public → Copy Link *(bắt buộc)*
-- [ ] **Deployed link**: Publish → Get started → đặt URL (vd `mdedit.ai.studio`) *(+10 điểm)*
+- [x] **AI Studio link**: Share → access Public → Copy Link *(bắt buộc)* — đã có trong [`README.md`](../README.md)
+- [x] **Deployed link**: Publish → Get started → đặt URL (vd `mdedit.ai.studio`) *(+10 điểm)* — [mdedit.ai.studio](https://mdedit.ai.studio)
 - [ ] Kết nối GitHub trong AI Studio để đồng bộ code về repo này
-- [ ] Cập nhật 2 link + link video vào `README.md`
+- [x] Cập nhật 2 link + link video vào `README.md`
 
 ### Bước C — Video demo YouTube (~2–3 phút, public)
 Kịch bản gợi ý:
